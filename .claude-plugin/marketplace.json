@@ -1,0 +1,20 @@
+{
+  "name": "semi",
+  "owner": {
+    "name": "Semi"
+  },
+  "description": "Semi's Claude Code plugins: the coordinator kit and the Semi design system.",
+  "plugins": [
+    {
+      "name": "coordinator",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hoanghuynh296/semi-coordinator-kit.git",
+        "path": "plugins/coordinator",
+        "ref": "v0.15.0"
+      },
+      "description": "Run a software project with several Claude sessions: core principles + a per-project profile, a standard ledger, task issues, review and release procedures, a ledger lint, and guards.",
+      "version": "0.15.0"
+    }
+  ]
+}
