@@ -15,6 +15,17 @@
       },
       "description": "Run a software project with several Claude sessions: core principles + a per-project profile, a standard ledger, task issues, review and release procedures, a ledger lint, and guards.",
       "version": "0.15.1"
+    },
+    {
+      "name": "ui-kit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hoanghuynh296/semi-ui-kit.git",
+        "path": "plugin",
+        "ref": "v1.8.0"
+      },
+      "description": "Semi brand builder for Next.js 16 + React 19 + Tailwind 4: /semi-brand, /semi-new-app, /semi-check, /semi-sync; plus UI rules, lint hook and the docs MCP server.",
+      "version": "1.8.0"
     }
   ]
 }
