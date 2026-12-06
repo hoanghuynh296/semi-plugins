@@ -6,7 +6,7 @@ its own repo; this repo holds only the list.
 | Plugin | Repo |
 |---|---|
 | `coordinator` | [semi-coordinator-kit](https://github.com/hoanghuynh296/semi-coordinator-kit) |
-| `design-system` | [semi-ui-kit](https://github.com/hoanghuynh296/semi-ui-kit) (joins with its first release under that name) |
+| `ui-kit` | [semi-ui-kit](https://github.com/hoanghuynh296/semi-ui-kit) (v1.8.0) |
 
 ## Install
 
