@@ -11,10 +11,10 @@
         "source": "git-subdir",
         "url": "https://github.com/hoanghuynh296/semi-coordinator-kit.git",
         "path": "plugins/coordinator",
-        "ref": "v0.16.0"
+        "ref": "v0.16.1"
       },
       "description": "Run a software project with several Claude sessions: core principles + a per-project profile, a standard ledger, task issues, review and release procedures, a ledger lint, and guards.",
-      "version": "0.16.0"
+      "version": "0.16.1"
     },
     {
       "name": "ui-kit",
